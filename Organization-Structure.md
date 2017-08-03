@@ -1,0 +1,3 @@
+I, Scott, am acting as benevolent dictator here. The code will be open source, so you can fork it if you want, but I want to make an actual thing, and not get bogged down in decision paralysis, so if there's a decision to be made, I'll decide.
+
+Currently there's no legal structure here, because there doesn't need to be, and there may never need to be. But thinking ahead, if this ends up being a sustainable thing, it's going to cost some money and for that cost to be sustainable, it may require some income, presumably member-funded. Income would make it important who legally owns it. Should that become relevant, Scott is the sole legal owner.
