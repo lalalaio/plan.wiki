@@ -1,0 +1,5 @@
+What do we name a website without words? One of the advantages of a site without words is it can be used by speakers of any language. But if we give it a language-specific name (e.g. using English words), that language will immediately indicate to speakers of other languages that it's not a place for them.
+
+Emoji domain names might be one way to solve this problem. Domain names like [🎹🎹🎹🎹.ws](http://🎹🎹🎹🎹.ws) are available now, but they're not especially functional. Nobody knows how to type emoji, making the site hard to get to, and most browsers expand emoji domains to something like xn--ql8haaa.ws, so no one would really see it.
+
+So far the best option seems to be syllables. Using romanized letters is still somewhat language-specific, but that seems to be somewhat unavoidable. So I (Scott) bought lalala.io, and that's the name for now, until someone comes up with a better idea.
