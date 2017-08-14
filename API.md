@@ -3,6 +3,7 @@ The API is currently here: https://ezkyx4kbc1.execute-api.us-east-1.amazonaws.co
 ## Current Endpoints
 
 * /post/latest GET (latest posts for everyone)
+* /post/{uuid} GET (details about a post)
 
 ## Potential Endpoints
 
@@ -10,4 +11,3 @@ The API is currently here: https://ezkyx4kbc1.execute-api.us-east-1.amazonaws.co
 * /post POST (create post)
 * /person/{uuid}/latest GET (latest posts per person)
 * /person/{uuid} GET (details about a person)
-* /post/{uuid} GET (details about a post)
